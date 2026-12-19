@@ -15,6 +15,7 @@ A private web app (Next.js, TypeScript, Postgres, serverless by default; every l
 - **Embedded BI**: your existing Looker Studio, Power BI or CRM dashboards listed beside the native reports, with health and staleness checks.
 - **Governance**: per-report access settings and a menu editor (no code change), autosave, an audit log and a security monitor with alerts.
 - **A metric contract**: one definitions registry in code, one lead engine, regions, channels, FX with money hover, fiscal year and honest comparisons.
+- **Ask the dashboard (optional)**: an in-app AI assistant that answers plain-language questions by tool calling over the reports' own data, cites the report and period, stays read only and sees only what each person may view. Anthropic Claude by default; OpenAI, Gemini, Azure OpenAI or a local model also work.
 - **A consistent report kit**: one filter bar, one table (left-aligned, trimmed text with full value on hover), compact big numbers with exact figures in exports, a "what the numbers say" list, PDF/CSV/HTML downloads, accessible charts, loading skeletons.
 
 The skill runs an intake first (your CRM, connectors, tools, regions, fiscal year, currency, brand, roles, hosting), then builds phase by phase.
@@ -139,6 +140,16 @@ Start with the intake questionnaire for anything I have not answered, write
 docs/company-profile.md, then do phase 0 of the build plan and stop.
 ```
 
+Once the core reports are live, add the assistant:
+
+```text
+Use the marketing-intelligence-platform skill to build Ask the dashboard
+(phase 10) with <Anthropic Claude | OpenAI | Gemini | Azure OpenAI>. Read
+only, one tool per report calling the reports' own fetchers, tools checked
+against each person's report access, every answer cites the report and
+period.
+```
+
 Follow-up prompts for every phase and every report are in [`references/starter-prompts.md`](skills/marketing-intelligence-platform/references/starter-prompts.md).
 
 ## Tools by category
@@ -159,7 +170,7 @@ Pick what you use; the platform works with any subset.
 | AI visibility / brand radar | Ahrefs Brand Radar, Semrush AI toolkit, Profound, Peec, Otterly | Share of voice and citations in AI answers |
 | Session analytics | Microsoft Clarity, Hotjar, FullStory | Behaviour on pages |
 | Site speed | PageSpeed Insights, CrUX | Core Web Vitals |
-| LLM provider | Anthropic Claude or others | Optional narrative drafts and notes summaries |
+| LLM provider | Anthropic Claude, OpenAI, Gemini, Azure OpenAI, local models | Optional narrative drafts, notes summaries and the Ask the dashboard assistant |
 | Hosting | Vercel, Netlify, Cloudflare, AWS | Runtime and scheduled jobs |
 | Database / auth | Supabase, Postgres + any auth, Firebase | Sign-in, roles, snapshots, history |
 | BI embeds | Looker Studio, Power BI, Tableau, CRM dashboards | Portal entries |
@@ -176,6 +187,7 @@ Each category has a reference file covering what it is used for, the fields and 
 | Channels | Paid media, web analytics, search console, SEO authority, site speed, AI referral traffic and AI visibility, LinkedIn organic, YouTube, Google Business Profile, email insights, events and webinars ROI |
 | Change | Website migration or merger impact (numbers only, before and after) |
 | Portal | Embedded BI viewer |
+| Assistant (optional) | Ask the dashboard: tool calling over the reports' data, cited, role-aware, read only |
 
 Out of scope by design: ad account audits, campaign builders, keyword research and anything that writes to an ad account.
 
@@ -190,7 +202,7 @@ marketing-intelligence-hub/
 │           ├── intake-questionnaire.md
 │           ├── build-plan.md
 │           ├── starter-prompts.md
-│           ├── architecture/           blueprint, auth, access, security, data layer, env, runbook, deploy, tests
+│           ├── architecture/           blueprint, auth, access, security, data layer, env, runbook, deploy, tests, AI assistant
 │           ├── connectors/             one file per tool category
 │           ├── metrics/                library, leads, regions and channels, FX, periods, attribution
 │           ├── design/                 design system and shared components

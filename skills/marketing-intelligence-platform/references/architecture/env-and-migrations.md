@@ -29,7 +29,7 @@
 | SEO platform | `AHREFS_API_TOKEN` / `SEMRUSH_API_KEY` | SEO authority, brand radar |
 | Site speed | `PAGESPEED_API_KEY` | Site speed |
 | Session analytics | `CLARITY_API_TOKEN`, `CLARITY_PROJECT_ID` | Behaviour |
-| LLM | `ANTHROPIC_API_KEY`, `NARRATIVE_MODEL` | Optional narrative drafts, notes summariser |
+| LLM | `LLM_PROVIDER`, the provider's key (e.g. `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`), `NARRATIVE_MODEL`, `ASSISTANT_ENABLED`, `ASSISTANT_MODEL`, `ASSISTANT_QUESTIONS_PER_DAY` | Optional narrative drafts, notes summariser, Ask the dashboard |
 | Email sending | `RESEND_API_KEY` (or SMTP) , `ALERTS_EMAIL`, `ALERTS_EMAIL_FROM` | Alerts, digests |
 | Chat alerts | `ALERTS_TEAMS_WEBHOOK_URL` / `ALERTS_SLACK_WEBHOOK_URL` | Alerts |
 | Security | `SECURITY_ALERT_EMAIL`, `SECURITY_USUAL_COUNTRIES`, `SECURITY_BLOCK_AI_BOTS`, `SECURITY_SESSION_RATE_MAX` | Security monitor |

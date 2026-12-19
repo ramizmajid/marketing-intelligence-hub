@@ -1,8 +1,8 @@
 ---
 name: marketing-intelligence-platform
-description: "When the user wants to build, extend or fix an internal marketing intelligence platform: a signed-in dashboard that joins CRM, ad, web, search, SEO, social, email, events and revenue data into native reports plus embedded BI. Covers the intake, architecture, auth and roles, connectors by tool category, daily snapshots, metric definitions, design rules, a catalogue of about 28 reports and a phased build plan. Not for ad account changes or keyword research."
+description: "When the user wants to build, extend or fix an internal marketing intelligence platform: a signed-in dashboard that joins CRM, ad, web, search, SEO, social, email, events and revenue data into native reports plus embedded BI. Covers the intake, architecture, auth and roles, connectors by tool category, daily snapshots, metric definitions, design rules, a catalogue of about 28 reports, an optional in-app AI assistant and a phased build plan. Not for ad account changes or keyword research."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Marketing intelligence platform
@@ -82,7 +82,7 @@ Use this unless the intake says otherwise. Alternatives per layer are in
 | Hosting and cron | Vercel (serverless functions + Vercel Cron) | Netlify, Cloudflare, AWS |
 | Charts | Recharts behind an accessible wrapper | ECharts, Chart.js, Visx |
 | Tests | Vitest for pure logic | Jest |
-| LLM (optional) | Anthropic Claude for narrative summaries | Any provider |
+| LLM (optional) | Anthropic Claude for narrative drafts and Ask the dashboard | OpenAI, Gemini, Azure OpenAI, local models |
 
 ---
 
@@ -101,6 +101,7 @@ Use this unless the intake says otherwise. Alternatives per layer are in
 | Runbook, admin system page | `references/architecture/runbook-and-system-page.md` |
 | Deploys, cron limits | `references/architecture/deployment-and-crons.md` |
 | Tests, verification | `references/architecture/testing-and-verification.md` |
+| In-app AI assistant ("Ask the dashboard"), tool calling | `references/architecture/ask-the-dashboard.md` |
 | Any data source | `references/connectors/connectors-overview.md`, then the category file |
 | Defining or changing a metric | `references/metrics/metrics-library.md` |
 | Leads, stages, exclusions, dedupe, events as leads | `references/metrics/lead-definition.md` |
@@ -205,6 +206,7 @@ Full checklists and verification steps are in `references/build-plan.md`.
 | 7. Channel reports | Search console, SEO authority, site speed, AI traffic, LinkedIn, YouTube, business profile, email, events | Each report fails soft per source |
 | 8. Leadership reports | Weekly performance, KPI dashboard, scorecards, brand and visibility, director pack, plan vs actual | Every figure links back to its source report |
 | 9. Hardening | Exports, accessibility, runbook, security review, load tests | Runbook rebuild-from-zero works on a fresh project |
+| 10. Ask the dashboard (optional) | Read-only AI assistant over the reports' own data, via tool calling | Answers match their reports, cite them, and respect report access |
 
 Stop at the end of each phase. Report what was built, what was verified, what
 is still open, and the next phase's first step.
@@ -222,6 +224,7 @@ Full wording, defaults and follow-ups: `references/intake-questionnaire.md`.
 4. Tools per category: web analytics, search console, SEO platform, ad
    platforms, email/marketing automation, social, events/webinars, AI
    visibility, session analytics, LLM provider, BI embeds.
+   Whether to enable the "Ask the dashboard" assistant, and its budget.
 5. Regions (default five-way grouping), fiscal year start month, home
    currency, other currencies in use, locale and spelling.
 6. Brand: colours, fonts, logo files, light/dark.
@@ -246,6 +249,7 @@ Full specs: `references/reports/report-catalogue.md` and one file per report.
 | Channels | Paid media, web analytics, search console, SEO authority, site speed, AI referral traffic and AI visibility, LinkedIn organic, YouTube, business profile, email insights, events and webinars ROI |
 | Change | Website migration or merger impact (numbers only, before and after) |
 | Portal | Embedded BI report viewer with health and staleness |
+| Assistant (optional) | Ask the dashboard: questions in plain language, answered by tool calls over the reports' data, cited, role-aware |
 
 Each report spec lists: purpose, audience and default role, filters, KPIs,
 tables and charts, metric definitions, data sources by category, edge cases,
@@ -317,6 +321,8 @@ A short list; each connector file has the full set.
   cannot tell you.
 - Never put personal data (emails, phone numbers) in limited-role responses,
   URLs or logs.
+- An AI assistant, if built, only reads: every figure comes from a tool that
+  calls a report's own fetcher, and every answer cites the report and period.
 
 ## Related references
 

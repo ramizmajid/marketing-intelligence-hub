@@ -47,7 +47,7 @@ Never put secret values here.
 | AI visibility | | API | |
 | Session analytics | | export API | |
 | Site speed | | API key | |
-| LLM | | API key | optional |
+| LLM | | API key | optional; Ask the dashboard: yes/no, budget: |
 | BI embeds | | iframe | |
 
 ## Lead model

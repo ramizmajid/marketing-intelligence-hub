@@ -51,8 +51,15 @@ using `templates/company-profile.md`.
     Profound, Peec, Otterly, the CRM's AEO tool, none.
 16. **Session analytics:** Microsoft Clarity, Hotjar, FullStory, none.
 17. **Site speed:** PageSpeed Insights API, CrUX, none. [PageSpeed Insights]
-18. **LLM for narrative summaries:** Anthropic Claude, OpenAI, Google, Azure
-    OpenAI, none (deterministic sentences only). [none to start]
+18. **LLM provider:** Anthropic Claude, OpenAI, Google Gemini, Azure OpenAI,
+    a local model, none (deterministic sentences only). [none to start]
+    - Use it for narrative drafts and notes summaries? [no]
+    - Enable **Ask the dashboard**, the in-app assistant that answers
+      questions from the reports' own data (built late, phase 10)? [no]
+    - Monthly LLM budget and per-user daily question limit? [set a provider
+      spend cap; 60 questions per user per day]
+    - May the question text be stored for admins to review? [no; store tools
+      and reports used only]
 19. **BI embeds** to list in the portal: Looker Studio, Power BI, Tableau,
     CRM dashboards. How many, and do any need a separate sign-in?
 

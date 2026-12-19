@@ -125,6 +125,16 @@ sessions from <web analytics>, and share of voice and citations from <AI
 visibility tool>. Keep visits and answers in separate panels.
 ```
 
+```text
+Phase 10: build Ask the dashboard from the marketing-intelligence-platform
+skill (references/architecture/ask-the-dashboard.md). Provider: <Anthropic
+Claude | OpenAI | Gemini | Azure OpenAI>. Start with the KPI summary, leads
+by channel, web analytics and find-a-report tools. Read only, tools offered
+and re-checked per role from the report access settings, limited role gets
+summaries only, every answer cites the report and period, <60> questions
+per user per day. Add golden-question checks against the reports.
+```
+
 ## Maintenance prompts
 
 ```text

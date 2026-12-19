@@ -38,6 +38,7 @@ on the access page. "Suggested level" below is what most companies choose.
 | Email insights | `email-insights.md` | Email team | viewer | daily |
 | Website migration / merger impact | `website-migration-impact.md` | Web team, leadership | viewer | on demand jobs |
 | Embedded BI portal | `embedded-bi-portal.md` | Everyone | per entry | none |
+| Ask the dashboard (AI assistant, optional) | `../architecture/ask-the-dashboard.md` | Everyone signed in; answers limited to the reports each person may view | viewer (limited: summaries) | reads others |
 
 ## Shared expectations for every report
 

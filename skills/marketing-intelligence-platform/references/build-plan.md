@@ -153,6 +153,30 @@ from and matches it for the same filters.
 
 **Verify:** a person who did not build it can rebuild it from the runbook.
 
+## Phase 10. Ask the dashboard (optional)
+
+Only after the core reports, the metric contract and report access are
+stable, and only if the intake enabled it. Spec:
+`architecture/ask-the-dashboard.md`.
+
+- [ ] Tool registry: one read-only tool per report or metric family, typed
+      inputs (period, region, compare), calling the reports' own fetchers
+      and snapshots; start with the KPI summary, leads, web analytics and
+      find-a-report tools.
+- [ ] Access: tools offered and re-checked per role from the report access
+      settings; limited role gets summaries only; refusals recorded.
+- [ ] Provider adapter (default Anthropic Claude; any tool-calling provider),
+      tool loop with a step limit, citation and honest-download checks.
+- [ ] Streaming route with session check, feature flag, history trim and
+      per-user rate limit; activity log entry per question.
+- [ ] Panel: floating button, suggested questions, streaming, tool chips,
+      Source links, downloads.
+- [ ] Runbook: env vars, model, limits, budget, how to switch it off.
+
+**Verify:** a viewer and an editor ask the same revenue question and only the
+editor gets figures; ten golden questions match their reports for the same
+period; a broken source gives "not available", not a guess.
+
 ---
 
 ## Working agreements for the AI

@@ -9,7 +9,9 @@ OpenAI.
   notes, monthly review prose). Never to compute numbers.
 - **Summarising pasted text** into structured rows (for example field
   marketing notes into one line per campaign).
-- An optional in-app assistant that answers questions from snapshots.
+- An optional in-app assistant ("Ask the dashboard") that answers questions
+  by tool calling over the reports' own fetchers and snapshots. Full spec:
+  `../architecture/ask-the-dashboard.md`.
 
 The default narrative ("what the numbers say") is **deterministic**: rules
 over the computed figures. Build that first; the LLM is a layer on top.

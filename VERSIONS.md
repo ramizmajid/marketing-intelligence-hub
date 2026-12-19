@@ -1,5 +1,14 @@
 # Versions
 
+## 1.1.0
+
+- Added Ask the dashboard, an optional in-app AI assistant
+  (`references/architecture/ask-the-dashboard.md`): tool registry over the
+  reports' own fetchers, report-access enforcement, guardrails, cost
+  controls, logging, tests and a provider-agnostic code sketch. Linked from
+  SKILL.md, the build plan (phase 10), the intake, the env template, the
+  report catalogue and the starter prompts.
+
 ## 1.0.0
 
 - First release: one skill, `marketing-intelligence-platform`, with intake
