@@ -1,0 +1,14 @@
+# Windsurf rules: marketing intelligence platform
+
+When the user asks to build, extend or fix an internal marketing dashboard or
+marketing intelligence platform:
+
+1. Read skills/marketing-intelligence-platform/SKILL.md and follow it.
+2. Run the intake (references/intake-questionnaire.md) unless
+   docs/company-profile.md exists in the user's project.
+3. Work one phase of references/build-plan.md at a time.
+4. Load reference files only when SKILL.md's router points to them.
+5. Reporting only: no ad account writes, ad audits, campaign builders or
+   keyword research.
+
+Repository maintenance rules are in AGENTS.md.

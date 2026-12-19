@@ -1,0 +1,19 @@
+{
+  "name": "marketing-intelligence-hub",
+  "owner": {
+    "name": "Rameez Majeed",
+    "url": "https://github.com/ramizmajid"
+  },
+  "metadata": {
+    "description": "A skill that lets an AI assistant build an internal marketing intelligence platform: CRM, ads, web, search, SEO, social, email, events and revenue in one dashboard",
+    "version": "1.0.0",
+    "repository": "https://github.com/ramizmajid/marketing-intelligence-hub"
+  },
+  "plugins": [
+    {
+      "name": "marketing-intelligence-platform",
+      "description": "Intake, architecture, auth and roles, connectors by tool category, daily snapshots, metric definitions, design rules, a catalogue of about 28 reports and a phased build plan for a marketing intelligence dashboard",
+      "source": "./"
+    }
+  ]
+}

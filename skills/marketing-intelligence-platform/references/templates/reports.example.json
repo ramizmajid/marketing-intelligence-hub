@@ -1,0 +1,36 @@
+[
+  {
+    "id": "web-traffic-looker",
+    "title": "Web traffic (legacy)",
+    "fullTitle": "Web traffic overview (Looker Studio)",
+    "group": "Web and search",
+    "icon": "fa-solid fa-chart-line",
+    "url": "https://lookerstudio.google.com/embed/reporting/<report-id>/page/<page-id>",
+    "type": "EmbeddedApp",
+    "access": "Google account with access to the report",
+    "status": "live",
+    "lastUpdated": "2026-01-15",
+    "tags": ["web", "traffic"],
+    "description": "Sessions and channels from before the native report existed.",
+    "notes": "Kept for history; the native web analytics report is the reference.",
+    "aliases": ["ga4 dashboard", "traffic"],
+    "categoryOrder": 10
+  },
+  {
+    "id": "crm-sales-dashboard",
+    "title": "Sales dashboard",
+    "fullTitle": "Sales dashboard (CRM)",
+    "group": "Sales",
+    "icon": "fa-solid fa-handshake",
+    "url": "https://<crm-host>/<dashboard-path>",
+    "type": "External Report",
+    "access": "Active CRM session required",
+    "status": "live",
+    "lastUpdated": "2026-03-01",
+    "tags": ["sales"],
+    "description": "The sales team's own CRM dashboard.",
+    "notes": "Opens in a new tab.",
+    "aliases": ["crm"],
+    "categoryOrder": 20
+  }
+]

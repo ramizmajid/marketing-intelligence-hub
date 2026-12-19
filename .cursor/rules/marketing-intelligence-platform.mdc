@@ -1,0 +1,18 @@
+---
+description: Build, extend or fix an internal marketing intelligence platform (dashboard joining CRM, ads, web, search, SEO, social, email, events and revenue data). Use when the user mentions a marketing dashboard, marketing reports, lead funnel, marketing ROI, director pack or connecting marketing tools.
+globs:
+alwaysApply: false
+---
+
+Read and follow `skills/marketing-intelligence-platform/SKILL.md`.
+
+- Start with `skills/marketing-intelligence-platform/references/intake-questionnaire.md`
+  unless `docs/company-profile.md` exists in the user's project.
+- Work one phase of `references/build-plan.md` at a time.
+- Load files from `references/` only when the router table in SKILL.md points
+  to them.
+- Reporting only: no ad account writes, ad audits, campaign builders or
+  keyword research.
+
+If this repository is installed into another project (for example under
+`.agents/marketing-intelligence-hub/`), prefix the paths above with that folder.
