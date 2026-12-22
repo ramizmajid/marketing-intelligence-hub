@@ -8,5 +8,14 @@
   "homepage": "https://github.com/ramzgrowthlab/marketing-intelligence-hub",
   "repository": "https://github.com/ramzgrowthlab/marketing-intelligence-hub",
   "license": "MIT",
-  "skills": "./skills"
+  "skills": "./skills",
+  "keywords": [
+    "marketing",
+    "analytics",
+    "dashboard",
+    "crm",
+    "hubspot",
+    "reporting",
+    "agent-skills"
+  ]
 }

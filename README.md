@@ -210,7 +210,7 @@ marketing-intelligence-hub/
 │           └── templates/              company profile, env example, report registry example, SQL
 ├── .claude-plugin/                     Claude Code marketplace and plugin
 ├── .codex-plugin/  .agents/plugins/    Codex plugin and marketplace
-├── .cursor/rules/                      Cursor rule
+├── .cursor-plugin/  .cursor/rules/     Cursor plugin manifest and rule
 ├── .github/copilot-instructions.md     Copilot
 ├── AGENTS.md  CLAUDE.md  GEMINI.md  .windsurfrules
 ├── CONTRIBUTING.md  VERSIONS.md  LICENSE

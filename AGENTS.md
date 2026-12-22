@@ -40,5 +40,6 @@ thin adapter pointing here. Do not duplicate content into them.
 - Never add company-specific names, account ids, URLs or secrets: describe
   the concept and say "map to your CRM's equivalent".
 - Version: bump `metadata.version` in SKILL.md and the version in
-  `.claude-plugin/*.json`, `.codex-plugin/plugin.json`; add a line to
+  `.claude-plugin/*.json`, `.codex-plugin/plugin.json`,
+  `.cursor-plugin/plugin.json`; add a line to
   `VERSIONS.md`.

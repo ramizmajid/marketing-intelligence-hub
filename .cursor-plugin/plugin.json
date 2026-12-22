@@ -1,0 +1,21 @@
+{
+  "name": "marketing-intelligence-platform",
+  "displayName": "Marketing Intelligence Platform",
+  "version": "1.1.0",
+  "description": "Build an internal marketing intelligence platform with any CRM, data connector and marketing tool stack",
+  "author": {
+    "name": "Rameez Majeed",
+    "url": "https://github.com/ramzgrowthlab"
+  },
+  "homepage": "https://github.com/ramzgrowthlab/marketing-intelligence-hub",
+  "repository": "https://github.com/ramzgrowthlab/marketing-intelligence-hub",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "analytics",
+    "dashboard",
+    "crm",
+    "reporting",
+    "skills"
+  ]
+}
