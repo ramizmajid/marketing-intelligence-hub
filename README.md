@@ -39,39 +39,39 @@ All adapters are thin pointers to the same canonical content.
 ### Option 1: skills CLI (recommended)
 
 ```bash
-npx skills add ramizmajid/marketing-intelligence-hub
+npx skills add ramzgrowthlab/marketing-intelligence-hub
 ```
 
 From inside an agent session, name the agent so it installs where that agent looks:
 
 ```bash
-npx skills add ramizmajid/marketing-intelligence-hub -a claude-code
+npx skills add ramzgrowthlab/marketing-intelligence-hub -a claude-code
 ```
 
 Or with the GitHub CLI:
 
 ```bash
-gh skill install ramizmajid/marketing-intelligence-hub --all --agent claude-code
+gh skill install ramzgrowthlab/marketing-intelligence-hub --all --agent claude-code
 ```
 
 ### Option 2: Claude Code plugin
 
 ```bash
-/plugin marketplace add ramizmajid/marketing-intelligence-hub
+/plugin marketplace add ramzgrowthlab/marketing-intelligence-hub
 /plugin install marketing-intelligence-platform
 ```
 
 Outside an interactive session:
 
 ```bash
-claude plugin marketplace add ramizmajid/marketing-intelligence-hub
+claude plugin marketplace add ramzgrowthlab/marketing-intelligence-hub
 claude plugin install marketing-intelligence-platform@marketing-intelligence-hub
 ```
 
 ### Option 3: OpenAI Codex
 
 ```bash
-codex plugin marketplace add ramizmajid/marketing-intelligence-hub
+codex plugin marketplace add ramzgrowthlab/marketing-intelligence-hub
 ```
 
 Then run `/plugins` in a Codex session and install **marketing-intelligence-platform**. Codex also reads `AGENTS.md` if you clone the repo into your project.
@@ -81,7 +81,7 @@ Then run `/plugins` in a Codex session and install **marketing-intelligence-plat
 Clone the repo into your project (for example `.agents/marketing-intelligence-hub`) and copy the rule:
 
 ```bash
-git clone https://github.com/ramizmajid/marketing-intelligence-hub.git .agents/marketing-intelligence-hub
+git clone https://github.com/ramzgrowthlab/marketing-intelligence-hub.git .agents/marketing-intelligence-hub
 mkdir -p .cursor/rules
 cp .agents/marketing-intelligence-hub/.cursor/rules/marketing-intelligence-platform.mdc .cursor/rules/
 ```
@@ -108,11 +108,11 @@ Clone as above and append `.agents/marketing-intelligence-hub/.windsurfrules` to
 
 ```bash
 # copy the skill into the cross-agent folder
-git clone https://github.com/ramizmajid/marketing-intelligence-hub.git
+git clone https://github.com/ramzgrowthlab/marketing-intelligence-hub.git
 cp -r marketing-intelligence-hub/skills/* .agents/skills/
 
 # or keep it updatable
-git submodule add https://github.com/ramizmajid/marketing-intelligence-hub.git .agents/marketing-intelligence-hub
+git submodule add https://github.com/ramzgrowthlab/marketing-intelligence-hub.git .agents/marketing-intelligence-hub
 ```
 
 Then tell your assistant: "Read `.agents/skills/marketing-intelligence-platform/SKILL.md` and follow it."
