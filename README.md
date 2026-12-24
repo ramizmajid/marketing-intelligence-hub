@@ -217,6 +217,10 @@ marketing-intelligence-hub/
 └── README.md
 ```
 
+## Related
+
+- [multi-touch-attribution-hub](https://github.com/ramzgrowthlab/multi-touch-attribution-hub) - a companion skill that goes deep on one hard problem this platform touches: multi-touch, account-level marketing attribution. Identity resolution between anonymous marketing data and CRM companies, touch quality grading, account intent scoring, target-account coverage and double-counting control. Use this repo for breadth across every marketing channel; use that one for depth on which accounts marketing actually reached and influenced. They can be built side by side.
+
 ## Contributing
 
 Real-world corrections are the most useful contribution: a connector gotcha, a definition that survived scrutiny, a missing edge case. See [CONTRIBUTING.md](CONTRIBUTING.md). Please keep everything generic: no company names, ids, URLs or secrets.
